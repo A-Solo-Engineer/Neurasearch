@@ -39,6 +39,7 @@ The system runs an autonomous dialogue loop between two LLM-powered "Talker" age
 ```bash
 # 1. Clone the repository
 git clone https://github.com/A-Solo-Engineer/Neurasearch
+
 cd Neurasearch
 
 # 2. Install dependencies
@@ -69,7 +70,8 @@ Neurasearch/
 ├── README.md        
 ├── ARCHITECTURE.md  
 ├── RESEARCH_LOG.md  
-└── SETUP.md         
+├── SETUP.md         
+└── CONTRIBUTING.md  
 ```
 
 ---
@@ -87,6 +89,7 @@ The most persistent problem observed across all test runs was **"Yes-Man" Bias**
 | [ARCHITECTURE.md](ARCHITECTURE.md) | System design, component roles, data-flow |
 | [RESEARCH_LOG.md](RESEARCH_LOG.md) | Experiment log, problems, conclusions |
 | [SETUP.md](SETUP.md) | Installation, configuration, running |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Guidelines for contributing and coding standards |
 
 ---
 
